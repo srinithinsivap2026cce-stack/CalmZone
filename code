@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CalmZone</title>
+
+    <style>
+        body {
+            background-color: #e8f5e9;
+            font-family: Arial;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #4c8060;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #c8e6c9;
+            padding: 15px;
+        }
+
+        nav a {
+            color: darkgreen;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            background-color: white;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #36734d;
+        }
+
+        button {
+            background-color: #4c8060;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        audio {
+            width: 90%;
+        }
+
+        video {
+            width: 90%;
+            max-width: 450px;
+        }
+
+        #quote {
+            font-size: 20px;
+            color: #36734d;
+        }
+
+        footer {
+            background-color: #4c8060;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Heading -->
+    <header>
+        <h1>CalmZone</h1>
+        <p>Relax Your Mind and Stay Happy</p>
+    </header>
+
+    <!-- Menu -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#audio">Audio</a>
+        <a href="#video">Video</a>
+        <a href="#quotes">Quotes</a>
+    </nav>
+
+    <!-- Home -->
+    <section id="home">
+        <h2>Welcome to CalmZone</h2>
+
+        <p>
+            Life can be busy and stressful.
+            Take some time for yourself.
+            Relax your mind and enjoy the moment.
+        </p>
+    </section>
+
+    <!-- Meditation Audio -->
+    <section id="audio">
+        <h2>Meditation Audio</h2>
+
+        <p>Listen to some peaceful music.</p>
+
+        <audio controls>
+            <source src="meditation.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+
+    <!-- Meditation Video -->
+    <section id="video">
+        <h2>Meditation Video</h2>
+
+        <p>Watch the video and practice meditation.</p>
+
+        <video controls>
+            <source src="meditation.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!-- Daily Quotes -->
+    <section id="quotes">
+        <h2>Daily Quotes</h2>
+
+        <p id="quote">Believe in yourself!</p>
+
+        <button onclick="changeQuote()">New Quote</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>CalmZone - Keep Calm and Stay Positive</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+
+        let quotes = [
+            "Believe in yourself!",
+            "Never give up!",
+            "Peace begins with a smile.",
+            "Every day is a new beginning.",
+            "Stay positive and be happy.",
+            "Small steps make big changes.",
+            "Be calm and stay strong.",
+            "Enjoy every moment of life.",
+            "Your happiness matters.",
+            "Take a deep breath and relax."
+        ];
+
+        function changeQuote() {
+
+            let random = Math.floor(Math.random() * quotes.length);
+
+            document.getElementById("quote").innerHTML = quotes[random];
+
+        }
+
+    </script>
+
+</body>
+</html>
